@@ -24,7 +24,8 @@ ENV/
 Thumbs.db
 
 # Project specific
+# lesson_plan.pdf - keeping this as it's a deliverable
+# Other PDFs will be ignored
 *.pdf
-# Uncomment if you don't want to track generated PDFs
-# But keeping it for now since PDF is required deliverable
+!lesson_plan.pdf
 

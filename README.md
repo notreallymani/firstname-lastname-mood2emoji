@@ -111,7 +111,7 @@ If you're having network connectivity issues installing TextBlob:
   - Negative words → negative numbers
   - Neutral words → numbers near zero
 - **Show the Teacher Mode diagram** from the app
-- Explain **thresholds**: If score > 0.1 = happy, if < -0.1 = sad, else = neutral
+- Explain **thresholds**: If score > 0.05 = happy, if < -0.05 = sad, else = neutral
 
 **Part 3: Hands-On Activity (25 minutes)**
 - Have students test the app with various sentences:
@@ -172,8 +172,8 @@ These limitations are actually great teaching opportunities! They show students 
 2. Safety filter checks for inappropriate content
 3. If safe, TextBlob analyzes the sentiment (polarity: -1 to +1)
 4. Polarity is mapped to emoji using thresholds:
-   - > 0.1 → 😀 (happy)
-   - < -0.1 → 😞 (sad)
+   - > 0.05 → 😀 (happy)
+   - < -0.05 → 😞 (sad)
    - Otherwise → 😐 (neutral)
 5. Result displayed with explanation
 
